@@ -4,6 +4,8 @@ Welcome to the project-oval wiki!
 ## Startup Guide
 startup guide page link
 
+* [Intro + startup guide](https://github.com/ncsu-yoon-lab/project-oval/wiki/Startup-Guide)
+
 ## Software
 links to software team docs
 
