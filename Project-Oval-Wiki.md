@@ -1,6 +1,8 @@
 Welcome to the project-oval wiki!
 
 # Documentation index
+## Startup Guide
+startup guide page link
 
 ## Software
 links to software team docs
