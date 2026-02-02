@@ -10,6 +10,7 @@ This guide assumes:
 ---
 
 ## 1. Install Webots (Ubuntu)
+NOTE: I came up with this install guide after installing it myself, so it needs to be tested again for accuracy. For the most up to date guide on how to install webots, look here first: [webots install guide](cyberbotics.com/doc/guide/installation-procedure)
 
 Webots is **not** installed via apt by default. Use the official Cyberbotics repository.
 
