@@ -1,4 +1,6 @@
 # Oval Car Webots Simulation
+Reading this page is a good perquisite for install and usage: [ros2 webots docs](https://docs.ros.org/en/humble/Tutorials/Advanced/Simulators/Webots/Simulation-Webots.html)
+
 
 This page documents how to install Webots, configure ROS 2 Humble Webots support, build the Oval car simulation, and run it.
 
