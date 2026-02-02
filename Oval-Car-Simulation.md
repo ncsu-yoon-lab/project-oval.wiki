@@ -238,10 +238,17 @@ Planned integrations:
   - High-level autonomous commands
   - Direct driver-node integration
 
+- **Adding more sensors**
+ - Add GPS sensor
+ - Add camera sensor
+
+
+- 
+
 ---
 
 ## Notes
 
 - This simulation is under active development
 - Interfaces may change
-- Keep your branch up to date
+- Reach out to me on slack if you need any help with the simulation.
