@@ -110,6 +110,30 @@ This launches:
 - The Oval car model
 - The simulated driver node
 
+The car currently only has a lidar sensor (gps will be added soon).
+
+You can run:
+`bash
+ros2 topic list
+`
+
+and see the ros2 topics the simulation is current supporting:
+```
+/brake
+/parameter_events
+/remove_urdf_robot
+/rosout
+/scan
+/scan/point_cloud
+/xbox_controller/mode
+/xbox_controller/steer
+/xbox_controller/throttle
+```
+
+Moreover, you can see the lidar data being collected within the sim via:
+```bash
+ros2 topic echo /scan
+```
 ---
 
 ## 6. Driver Node Overview
