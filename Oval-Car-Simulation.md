@@ -174,17 +174,6 @@ Currently available worlds:
 
 This section verifies that the simulation responds correctly to real control input.
 
-### 8.1 Connect Xbox Controller
-
-Plug in or pair an Xbox controller.
-
-Confirm Linux sees it:
-
-```bash
-ls /dev/input/js*
-```
-
-You should see at least one device (e.g. `/dev/input/js0`).
 
 ---
 
